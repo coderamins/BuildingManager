@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="5.0.17" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Behaviors\" />
+    <Folder Include="Common\" />
+    <Folder Include="Features\Auth\" />
+    <Folder Include="Features\Depts\Commands\" />
+    <Folder Include="Features\Depts\DTOs\" />
+    <Folder Include="Features\Depts\Validators\" />
+    <Folder Include="Features\Expenses\DTOs\" />
+    <Folder Include="Features\Expenses\Queries\" />
+    <Folder Include="Features\Expenses\Validators\" />
+    <Folder Include="Features\PaymentReceipts\Commands\" />
+    <Folder Include="Features\PaymentReceipts\Queries\" />
+    <Folder Include="Features\Payments\" />
+    <Folder Include="Features\Reports\" />
+    <Folder Include="Features\Units\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BuildingManager.Domain\BuildingManager.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
